@@ -1,8 +1,9 @@
 <h1>All the kittens!</h1>
+<%= link_to "Add kitten", new_kitten_path%>
 <ul>
     <%@kittens.each do |k|%>
         <li>
-            <p>Name: <%=k.name%></p>
+            <%= link_to k.name, "/kittens/#{k.id}" %>
             <p>Age: <%=k.age%></p>
             <p>Cuteness: <%=k.cuteness%></p>
             <p>Softness: <%=k.softness%></p>
