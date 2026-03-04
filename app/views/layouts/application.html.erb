@@ -24,6 +24,11 @@
   </head>
 
   <body>
+    <% flash.each do |type, msg| %>
+      <div><font></font>
+        <%= msg %><font></font>
+      </div><font></font>
+    <% end %><font></font>
     <%= yield %>
   </body>
 </html>
